@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T07:50:07+00:00",
-  "latest": "2026-12-01",
+  "updated_at": "2026-12-02T14:32:47+00:00",
+  "latest": "2026-12-02",
   "runs": [
     {
       "date": "2026-06-24",
@@ -901,6 +901,16 @@
       "pct_deployed": 0.0,
       "demo": false,
       "quotes_trusted": false
+    },
+    {
+      "date": "2026-12-02",
+      "light": "GREEN",
+      "row_count": 2,
+      "near_miss_count": 9,
+      "top_score": 0.08854802028479256,
+      "pct_deployed": 0.0,
+      "demo": false,
+      "quotes_trusted": true
     }
   ]
 }
