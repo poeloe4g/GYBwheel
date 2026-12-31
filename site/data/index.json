@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T22:51:35+00:00",
-  "latest": "2026-12-30",
+  "updated_at": "2026-12-31T22:45:43+00:00",
+  "latest": "2026-12-31",
   "runs": [
     {
       "date": "2026-06-24",
@@ -1088,6 +1088,16 @@
       "row_count": 7,
       "near_miss_count": 25,
       "top_score": 0.14273585046272044,
+      "pct_deployed": 0.0,
+      "demo": false,
+      "quotes_trusted": false
+    },
+    {
+      "date": "2026-12-31",
+      "light": "YELLOW",
+      "row_count": 1,
+      "near_miss_count": 25,
+      "top_score": 0.11053283787881746,
       "pct_deployed": 0.0,
       "demo": false,
       "quotes_trusted": false
