@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T22:45:43+00:00",
+  "updated_at": "2027-01-01T22:50:26+00:00",
   "outcomes": {
     "2026-07-03|NVDA|2026-08-07|175.0": {
       "run_date": "2026-07-03",
@@ -59072,20 +59072,2933 @@
       "realized_roc": 0.011164,
       "annualized_realized": 0.135833,
       "evaluated_at": "2026-12-25"
+    },
+    "2026-11-17|ISRG|2026-12-31|400.0": {
+      "run_date": "2026-11-17",
+      "ticker": "ISRG",
+      "expiration": "2026-12-31",
+      "strike": 400.0,
+      "premium": 6.1,
+      "spot": 437.75,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 430.44,
+      "min_close": 395.64,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.01525,
+      "annualized_realized": 0.126506,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-18|PFE|2026-12-31|26.0": {
+      "run_date": "2026-11-18",
+      "ticker": "PFE",
+      "expiration": "2026-12-31",
+      "strike": 26.0,
+      "premium": 0.245,
+      "spot": 28.06,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 26.41,
+      "min_close": 25.5,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.009423,
+      "annualized_realized": 0.079987,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-18|AMD|2026-12-31|445.0": {
+      "run_date": "2026-11-18",
+      "ticker": "AMD",
+      "expiration": "2026-12-31",
+      "strike": 445.0,
+      "premium": 17.0375,
+      "spot": 530.14,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 466.37,
+      "min_close": 406.03,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.038287,
+      "annualized_realized": 0.32499,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-18|PLTR|2026-12-31|135.0": {
+      "run_date": "2026-11-18",
+      "ticker": "PLTR",
+      "expiration": "2026-12-31",
+      "strike": 135.0,
+      "premium": 3.6125,
+      "spot": 156.67,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 210.54,
+      "min_close": 143.49,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.026759,
+      "annualized_realized": 0.227143,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-18|QCOM|2026-12-31|140.0": {
+      "run_date": "2026-11-18",
+      "ticker": "QCOM",
+      "expiration": "2026-12-31",
+      "strike": 140.0,
+      "premium": 4.1,
+      "spot": 159.81,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 158.28,
+      "min_close": 145.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.029286,
+      "annualized_realized": 0.248588,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-19|QCOM|2026-12-31|140.0": {
+      "run_date": "2026-11-19",
+      "ticker": "QCOM",
+      "expiration": "2026-12-31",
+      "strike": 140.0,
+      "premium": 3.6375,
+      "spot": 162.01,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 158.28,
+      "min_close": 145.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.025982,
+      "annualized_realized": 0.225797,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-19|TSLA|2026-12-31|330.0": {
+      "run_date": "2026-11-19",
+      "ticker": "TSLA",
+      "expiration": "2026-12-31",
+      "strike": 330.0,
+      "premium": 8.2125,
+      "spot": 374.41,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 389.99,
+      "min_close": 345.82,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.024886,
+      "annualized_realized": 0.216274,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-19|NKE|2026-12-31|30.0": {
+      "run_date": "2026-11-19",
+      "ticker": "NKE",
+      "expiration": "2026-12-31",
+      "strike": 30.0,
+      "premium": 0.6100000000000001,
+      "spot": 34.33,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [],
+      "expiry_close": 32.44,
+      "min_close": 31.75,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.020333,
+      "annualized_realized": 0.176706,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-24|AAPL|2026-12-31|320.0": {
+      "run_date": "2026-11-24",
+      "ticker": "AAPL",
+      "expiration": "2026-12-31",
+      "strike": 320.0,
+      "premium": 2.75,
+      "spot": 349.08,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 337.33,
+      "min_close": 326.57,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.008594,
+      "annualized_realized": 0.084776,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-24|AMD|2026-12-31|375.0": {
+      "run_date": "2026-11-24",
+      "ticker": "AMD",
+      "expiration": "2026-12-31",
+      "strike": 375.0,
+      "premium": 15.874999999999998,
+      "spot": 453.46,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread"
+      ],
+      "flag_codes": [],
+      "expiry_close": 466.37,
+      "min_close": 406.03,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.042333,
+      "annualized_realized": 0.417613,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-24|CRM|2026-12-31|160.0": {
+      "run_date": "2026-11-24",
+      "ticker": "CRM",
+      "expiration": "2026-12-31",
+      "strike": 160.0,
+      "premium": 4.0125,
+      "spot": 185.46,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [],
+      "expiry_close": 152.53,
+      "min_close": 152.53,
+      "win": false,
+      "touched": true,
+      "realized_roc": -0.021609,
+      "annualized_realized": -0.213174,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-24|TSLA|2026-12-31|340.0": {
+      "run_date": "2026-11-24",
+      "ticker": "TSLA",
+      "expiration": "2026-12-31",
+      "strike": 340.0,
+      "premium": 8.4,
+      "spot": 385.46,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 389.99,
+      "min_close": 347.87,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.024706,
+      "annualized_realized": 0.24372,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-24|QCOM|2026-12-31|145.0": {
+      "run_date": "2026-11-24",
+      "ticker": "QCOM",
+      "expiration": "2026-12-31",
+      "strike": 145.0,
+      "premium": 3.5175,
+      "spot": 165.38,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 158.28,
+      "min_close": 145.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.024259,
+      "annualized_realized": 0.239308,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-24|ACN|2026-12-31|195.0": {
+      "run_date": "2026-11-24",
+      "ticker": "ACN",
+      "expiration": "2026-12-31",
+      "strike": 195.0,
+      "premium": 4.25,
+      "spot": 222.29,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 234.04,
+      "min_close": 213.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.021795,
+      "annualized_realized": 0.215003,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-24|NKE|2026-12-31|30.0": {
+      "run_date": "2026-11-24",
+      "ticker": "NKE",
+      "expiration": "2026-12-31",
+      "strike": 30.0,
+      "premium": 0.5775,
+      "spot": 33.76,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 32.44,
+      "min_close": 31.75,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.01925,
+      "annualized_realized": 0.189899,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-24|INTU|2026-12-31|245.0": {
+      "run_date": "2026-11-24",
+      "ticker": "INTU",
+      "expiration": "2026-12-31",
+      "strike": 245.0,
+      "premium": 3.9250000000000003,
+      "spot": 275.46,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 274.99,
+      "min_close": 269.89,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.01602,
+      "annualized_realized": 0.158039,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|PFE|2026-12-31|27.0": {
+      "run_date": "2026-11-25",
+      "ticker": "PFE",
+      "expiration": "2026-12-31",
+      "strike": 27.0,
+      "premium": 0.33499999999999996,
+      "spot": 28.46,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 26.41,
+      "min_close": 25.5,
+      "win": false,
+      "touched": true,
+      "realized_roc": -0.009444,
+      "annualized_realized": -0.095756,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|VZ|2026-12-31|45.0": {
+      "run_date": "2026-11-25",
+      "ticker": "VZ",
+      "expiration": "2026-12-31",
+      "strike": 45.0,
+      "premium": 0.49,
+      "spot": 47.16,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 51.16,
+      "min_close": 46.8,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.010889,
+      "annualized_realized": 0.110401,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|META|2026-12-31|540.0": {
+      "run_date": "2026-11-25",
+      "ticker": "META",
+      "expiration": "2026-12-31",
+      "strike": 540.0,
+      "premium": 13.787500000000001,
+      "spot": 589.82,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 703.13,
+      "min_close": 625.2221,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.025532,
+      "annualized_realized": 0.25887,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|AAPL|2026-12-31|330.0": {
+      "run_date": "2026-11-25",
+      "ticker": "AAPL",
+      "expiration": "2026-12-31",
+      "strike": 330.0,
+      "premium": 3.4625000000000004,
+      "spot": 354.07,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 337.33,
+      "min_close": 326.57,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.010492,
+      "annualized_realized": 0.106382,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|AMD|2026-12-31|340.0": {
+      "run_date": "2026-11-25",
+      "ticker": "AMD",
+      "expiration": "2026-12-31",
+      "strike": 340.0,
+      "premium": 15.775,
+      "spot": 413.27,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 466.37,
+      "min_close": 407.45,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.046397,
+      "annualized_realized": 0.470415,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|AVGO|2026-12-31|255.0": {
+      "run_date": "2026-11-25",
+      "ticker": "AVGO",
+      "expiration": "2026-12-31",
+      "strike": 255.0,
+      "premium": 8.4375,
+      "spot": 301.08,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [],
+      "expiry_close": 386.85,
+      "min_close": 309.6488,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.033088,
+      "annualized_realized": 0.335478,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|NVDA|2026-12-31|135.0": {
+      "run_date": "2026-11-25",
+      "ticker": "NVDA",
+      "expiration": "2026-12-31",
+      "strike": 135.0,
+      "premium": 5.0125,
+      "spot": 155.38,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 134.85,
+      "min_close": 119.22,
+      "win": false,
+      "touched": true,
+      "realized_roc": 0.036019,
+      "annualized_realized": 0.365188,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|PLTR|2026-12-31|140.0": {
+      "run_date": "2026-11-25",
+      "ticker": "PLTR",
+      "expiration": "2026-12-31",
+      "strike": 140.0,
+      "premium": 3.875,
+      "spot": 161.18,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 210.54,
+      "min_close": 168.39,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.027679,
+      "annualized_realized": 0.28063,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|CRM|2026-12-31|170.0": {
+      "run_date": "2026-11-25",
+      "ticker": "CRM",
+      "expiration": "2026-12-31",
+      "strike": 170.0,
+      "premium": 4.949999999999999,
+      "spot": 193.26,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [],
+      "expiry_close": 152.53,
+      "min_close": 152.53,
+      "win": false,
+      "touched": true,
+      "realized_roc": -0.073647,
+      "annualized_realized": -0.746699,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|NOW|2026-12-31|80.0": {
+      "run_date": "2026-11-25",
+      "ticker": "NOW",
+      "expiration": "2026-12-31",
+      "strike": 80.0,
+      "premium": 2.085,
+      "spot": 91.74,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 81.63,
+      "min_close": 75.55,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.026062,
+      "annualized_realized": 0.264245,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|QCOM|2026-12-31|145.0": {
+      "run_date": "2026-11-25",
+      "ticker": "QCOM",
+      "expiration": "2026-12-31",
+      "strike": 145.0,
+      "premium": 4.1875,
+      "spot": 164.96,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 158.28,
+      "min_close": 145.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.028879,
+      "annualized_realized": 0.292804,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|TSLA|2026-12-31|340.0": {
+      "run_date": "2026-11-25",
+      "ticker": "TSLA",
+      "expiration": "2026-12-31",
+      "strike": 340.0,
+      "premium": 9.0125,
+      "spot": 384.68,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 389.99,
+      "min_close": 347.87,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.026507,
+      "annualized_realized": 0.268755,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|TXN|2026-12-31|230.0": {
+      "run_date": "2026-11-25",
+      "ticker": "TXN",
+      "expiration": "2026-12-31",
+      "strike": 230.0,
+      "premium": 6.887499999999999,
+      "spot": 258.44,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 283.62,
+      "min_close": 259.04,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.029946,
+      "annualized_realized": 0.303616,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|ADBE|2026-12-31|205.0": {
+      "run_date": "2026-11-25",
+      "ticker": "ADBE",
+      "expiration": "2026-12-31",
+      "strike": 205.0,
+      "premium": 4.737500000000001,
+      "spot": 232.08,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 202.2,
+      "min_close": 198.12,
+      "win": false,
+      "touched": true,
+      "realized_roc": 0.009451,
+      "annualized_realized": 0.095825,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|CAT|2026-12-31|480.0": {
+      "run_date": "2026-11-25",
+      "ticker": "CAT",
+      "expiration": "2026-12-31",
+      "strike": 480.0,
+      "premium": 10.65,
+      "spot": 540.63,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 567.74,
+      "min_close": 528.5,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.022187,
+      "annualized_realized": 0.224957,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|NKE|2026-12-31|32.0": {
+      "run_date": "2026-11-25",
+      "ticker": "NKE",
+      "expiration": "2026-12-31",
+      "strike": 32.0,
+      "premium": 0.7949999999999999,
+      "spot": 35.75,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "earnings"
+      ],
+      "flag_codes": [],
+      "expiry_close": 32.44,
+      "min_close": 31.75,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.024844,
+      "annualized_realized": 0.251888,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|CHTR|2026-12-31|120.0": {
+      "run_date": "2026-11-25",
+      "ticker": "CHTR",
+      "expiration": "2026-12-31",
+      "strike": 120.0,
+      "premium": 2.9125,
+      "spot": 135.87,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 177.66,
+      "min_close": 146.86,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.024271,
+      "annualized_realized": 0.246079,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|ACN|2026-12-31|205.0": {
+      "run_date": "2026-11-25",
+      "ticker": "ACN",
+      "expiration": "2026-12-31",
+      "strike": 205.0,
+      "premium": 3.775,
+      "spot": 232.32,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 234.04,
+      "min_close": 213.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.018415,
+      "annualized_realized": 0.186704,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|INTU|2026-12-31|250.0": {
+      "run_date": "2026-11-25",
+      "ticker": "INTU",
+      "expiration": "2026-12-31",
+      "strike": 250.0,
+      "premium": 4.625,
+      "spot": 279.42,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 274.99,
+      "min_close": 269.89,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.0185,
+      "annualized_realized": 0.187569,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|BA|2026-12-31|150.0": {
+      "run_date": "2026-11-25",
+      "ticker": "BA",
+      "expiration": "2026-12-31",
+      "strike": 150.0,
+      "premium": 2.3000000000000003,
+      "spot": 163.59,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 158.98,
+      "min_close": 150.17,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.015333,
+      "annualized_realized": 0.155463,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|IBM|2026-12-31|215.0": {
+      "run_date": "2026-11-25",
+      "ticker": "IBM",
+      "expiration": "2026-12-31",
+      "strike": 215.0,
+      "premium": 3.1325000000000003,
+      "spot": 235.62,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [],
+      "expiry_close": 279.22,
+      "min_close": 245.24,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.01457,
+      "annualized_realized": 0.147721,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|MSFT|2026-12-31|450.0": {
+      "run_date": "2026-11-25",
+      "ticker": "MSFT",
+      "expiration": "2026-12-31",
+      "strike": 450.0,
+      "premium": 6.0,
+      "spot": 496.13,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 457.31,
+      "min_close": 422.28,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.013333,
+      "annualized_realized": 0.135185,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|UNH|2026-12-31|310.0": {
+      "run_date": "2026-11-25",
+      "ticker": "UNH",
+      "expiration": "2026-12-31",
+      "strike": 310.0,
+      "premium": 4.637499999999999,
+      "spot": 341.88,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 350.1,
+      "min_close": 337.76,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.01496,
+      "annualized_realized": 0.151675,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|BKNG|2026-12-31|130.0": {
+      "run_date": "2026-11-25",
+      "ticker": "BKNG",
+      "expiration": "2026-12-31",
+      "strike": 130.0,
+      "premium": 1.6749999999999998,
+      "spot": 146.64,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 145.33,
+      "min_close": 145.33,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.012885,
+      "annualized_realized": 0.130636,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|GE|2026-12-31|285.0": {
+      "run_date": "2026-11-25",
+      "ticker": "GE",
+      "expiration": "2026-12-31",
+      "strike": 285.0,
+      "premium": 3.675,
+      "spot": 318.03,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 340.96,
+      "min_close": 319.7821,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.012895,
+      "annualized_realized": 0.130738,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|GM|2026-12-31|75.0": {
+      "run_date": "2026-11-25",
+      "ticker": "GM",
+      "expiration": "2026-12-31",
+      "strike": 75.0,
+      "premium": 1.1,
+      "spot": 82.32,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 90.31,
+      "min_close": 80.89,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.014667,
+      "annualized_realized": 0.148704,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|DE|2026-12-31|550.0": {
+      "run_date": "2026-11-25",
+      "ticker": "DE",
+      "expiration": "2026-12-31",
+      "strike": 550.0,
+      "premium": 7.574999999999999,
+      "spot": 613.76,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 615.51,
+      "min_close": 602.3741,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.013773,
+      "annualized_realized": 0.13964,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|MRK|2026-12-31|130.0": {
+      "run_date": "2026-11-25",
+      "ticker": "MRK",
+      "expiration": "2026-12-31",
+      "strike": 130.0,
+      "premium": 1.6099999999999999,
+      "spot": 141.57,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 137.39,
+      "min_close": 134.27,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.012385,
+      "annualized_realized": 0.125566,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-25|NFLX|2026-12-31|53.0": {
+      "run_date": "2026-11-25",
+      "ticker": "NFLX",
+      "expiration": "2026-12-31",
+      "strike": 53.0,
+      "premium": 0.665,
+      "spot": 58.87,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [],
+      "expiry_close": 62.34,
+      "min_close": 57.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.012547,
+      "annualized_realized": 0.127214,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|PFE|2026-12-31|27.0": {
+      "run_date": "2026-11-26",
+      "ticker": "PFE",
+      "expiration": "2026-12-31",
+      "strike": 27.0,
+      "premium": 0.33999999999999997,
+      "spot": 28.46,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 26.41,
+      "min_close": 25.5,
+      "win": false,
+      "touched": true,
+      "realized_roc": -0.009259,
+      "annualized_realized": -0.096561,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|META|2026-12-31|570.0": {
+      "run_date": "2026-11-26",
+      "ticker": "META",
+      "expiration": "2026-12-31",
+      "strike": 570.0,
+      "premium": 17.5125,
+      "spot": 609.89,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 703.13,
+      "min_close": 625.2221,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.030724,
+      "annualized_realized": 0.320404,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|AAPL|2026-12-31|330.0": {
+      "run_date": "2026-11-26",
+      "ticker": "AAPL",
+      "expiration": "2026-12-31",
+      "strike": 330.0,
+      "premium": 3.425,
+      "spot": 355.58,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 337.33,
+      "min_close": 326.57,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.010379,
+      "annualized_realized": 0.108236,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|AMD|2026-12-31|335.0": {
+      "run_date": "2026-11-26",
+      "ticker": "AMD",
+      "expiration": "2026-12-31",
+      "strike": 335.0,
+      "premium": 16.0,
+      "spot": 406.03,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread"
+      ],
+      "flag_codes": [],
+      "expiry_close": 466.37,
+      "min_close": 407.45,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.047761,
+      "annualized_realized": 0.498081,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|NVDA|2026-12-31|125.0": {
+      "run_date": "2026-11-26",
+      "ticker": "NVDA",
+      "expiration": "2026-12-31",
+      "strike": 125.0,
+      "premium": 4.074999999999999,
+      "spot": 149.3,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 134.85,
+      "min_close": 119.22,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.0326,
+      "annualized_realized": 0.339971,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|AVGO|2026-12-31|255.0": {
+      "run_date": "2026-11-26",
+      "ticker": "AVGO",
+      "expiration": "2026-12-31",
+      "strike": 255.0,
+      "premium": 9.275,
+      "spot": 300.86,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 386.85,
+      "min_close": 309.6488,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.036373,
+      "annualized_realized": 0.379314,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|PLTR|2026-12-31|140.0": {
+      "run_date": "2026-11-26",
+      "ticker": "PLTR",
+      "expiration": "2026-12-31",
+      "strike": 140.0,
+      "premium": 3.6875,
+      "spot": 163.59,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 210.54,
+      "min_close": 168.39,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.026339,
+      "annualized_realized": 0.274681,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|QCOM|2026-12-31|145.0": {
+      "run_date": "2026-11-26",
+      "ticker": "QCOM",
+      "expiration": "2026-12-31",
+      "strike": 145.0,
+      "premium": 3.95,
+      "spot": 168.66,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread"
+      ],
+      "flag_codes": [],
+      "expiry_close": 158.28,
+      "min_close": 145.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.027241,
+      "annualized_realized": 0.284089,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|NOW|2026-12-31|80.0": {
+      "run_date": "2026-11-26",
+      "ticker": "NOW",
+      "expiration": "2026-12-31",
+      "strike": 80.0,
+      "premium": 2.0625,
+      "spot": 92.16,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 81.63,
+      "min_close": 75.55,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.025781,
+      "annualized_realized": 0.268862,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|TXN|2026-12-31|235.0": {
+      "run_date": "2026-11-26",
+      "ticker": "TXN",
+      "expiration": "2026-12-31",
+      "strike": 235.0,
+      "premium": 6.637499999999999,
+      "spot": 270.19,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [],
+      "expiry_close": 283.62,
+      "min_close": 259.04,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.028245,
+      "annualized_realized": 0.294552,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|CRM|2026-12-31|170.0": {
+      "run_date": "2026-11-26",
+      "ticker": "CRM",
+      "expiration": "2026-12-31",
+      "strike": 170.0,
+      "premium": 4.1875,
+      "spot": 197.21,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 152.53,
+      "min_close": 152.53,
+      "win": false,
+      "touched": true,
+      "realized_roc": -0.078132,
+      "annualized_realized": -0.814809,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|TSLA|2026-12-31|335.0": {
+      "run_date": "2026-11-26",
+      "ticker": "TSLA",
+      "expiration": "2026-12-31",
+      "strike": 335.0,
+      "premium": 9.125,
+      "spot": 380.14,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "open_interest"
+      ],
+      "flag_codes": [],
+      "expiry_close": 389.99,
+      "min_close": 347.87,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.027239,
+      "annualized_realized": 0.284062,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|ACN|2026-12-31|215.0": {
+      "run_date": "2026-11-26",
+      "ticker": "ACN",
+      "expiration": "2026-12-31",
+      "strike": 215.0,
+      "premium": 5.574999999999999,
+      "spot": 240.49,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 234.04,
+      "min_close": 213.98,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.02593,
+      "annualized_realized": 0.270415,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|ADBE|2026-12-31|205.0": {
+      "run_date": "2026-11-26",
+      "ticker": "ADBE",
+      "expiration": "2026-12-31",
+      "strike": 205.0,
+      "premium": 4.6125,
+      "spot": 232.83,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 202.2,
+      "min_close": 198.12,
+      "win": false,
+      "touched": true,
+      "realized_roc": 0.008841,
+      "annualized_realized": 0.092204,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|CAT|2026-12-31|480.0": {
+      "run_date": "2026-11-26",
+      "ticker": "CAT",
+      "expiration": "2026-12-31",
+      "strike": 480.0,
+      "premium": 10.6875,
+      "spot": 543.69,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 567.74,
+      "min_close": 528.5,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.022266,
+      "annualized_realized": 0.232199,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|NKE|2026-12-31|33.0": {
+      "run_date": "2026-11-26",
+      "ticker": "NKE",
+      "expiration": "2026-12-31",
+      "strike": 33.0,
+      "premium": 0.7925,
+      "spot": 36.66,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 32.44,
+      "min_close": 31.75,
+      "win": false,
+      "touched": true,
+      "realized_roc": 0.007045,
+      "annualized_realized": 0.073474,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|CHTR|2026-12-31|130.0": {
+      "run_date": "2026-11-26",
+      "ticker": "CHTR",
+      "expiration": "2026-12-31",
+      "strike": 130.0,
+      "premium": 3.0125,
+      "spot": 147.27,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 177.66,
+      "min_close": 146.86,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.023173,
+      "annualized_realized": 0.241662,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|CSCO|2026-12-31|85.0": {
+      "run_date": "2026-11-26",
+      "ticker": "CSCO",
+      "expiration": "2026-12-31",
+      "strike": 85.0,
+      "premium": 1.4024999999999999,
+      "spot": 94.2,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 134.31,
+      "min_close": 97.04,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.0165,
+      "annualized_realized": 0.172071,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|MSFT|2026-12-31|445.0": {
+      "run_date": "2026-11-26",
+      "ticker": "MSFT",
+      "expiration": "2026-12-31",
+      "strike": 445.0,
+      "premium": 6.9,
+      "spot": 489.93,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread"
+      ],
+      "flag_codes": [],
+      "expiry_close": 457.31,
+      "min_close": 422.28,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.015506,
+      "annualized_realized": 0.161701,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|UNH|2026-12-31|315.0": {
+      "run_date": "2026-11-26",
+      "ticker": "UNH",
+      "expiration": "2026-12-31",
+      "strike": 315.0,
+      "premium": 5.0,
+      "spot": 346.19,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 350.1,
+      "min_close": 337.76,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.015873,
+      "annualized_realized": 0.165533,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|BKNG|2026-12-31|135.0": {
+      "run_date": "2026-11-26",
+      "ticker": "BKNG",
+      "expiration": "2026-12-31",
+      "strike": 135.0,
+      "premium": 2.1,
+      "spot": 149.5,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 145.33,
+      "min_close": 145.33,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.015556,
+      "annualized_realized": 0.162222,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|NFLX|2026-12-31|54.0": {
+      "run_date": "2026-11-26",
+      "ticker": "NFLX",
+      "expiration": "2026-12-31",
+      "strike": 54.0,
+      "premium": 0.8200000000000001,
+      "spot": 59.41,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread"
+      ],
+      "flag_codes": [],
+      "expiry_close": 62.34,
+      "min_close": 57.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.015185,
+      "annualized_realized": 0.15836,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|GE|2026-12-31|290.0": {
+      "run_date": "2026-11-26",
+      "ticker": "GE",
+      "expiration": "2026-12-31",
+      "strike": 290.0,
+      "premium": 4.6,
+      "spot": 316.98,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 340.96,
+      "min_close": 319.7821,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.015862,
+      "annualized_realized": 0.165419,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|BA|2026-12-31|150.0": {
+      "run_date": "2026-11-26",
+      "ticker": "BA",
+      "expiration": "2026-12-31",
+      "strike": 150.0,
+      "premium": 2.1525,
+      "spot": 164.53,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread"
+      ],
+      "flag_codes": [],
+      "expiry_close": 158.98,
+      "min_close": 150.17,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.01435,
+      "annualized_realized": 0.14965,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|INTU|2026-12-31|240.0": {
+      "run_date": "2026-11-26",
+      "ticker": "INTU",
+      "expiration": "2026-12-31",
+      "strike": 240.0,
+      "premium": 3.575,
+      "spot": 271.72,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 274.99,
+      "min_close": 269.89,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.014896,
+      "annualized_realized": 0.155342,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|IBM|2026-12-31|220.0": {
+      "run_date": "2026-11-26",
+      "ticker": "IBM",
+      "expiration": "2026-12-31",
+      "strike": 220.0,
+      "premium": 2.75,
+      "spot": 243.47,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 279.22,
+      "min_close": 245.24,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.0125,
+      "annualized_realized": 0.130357,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|LLY|2026-12-31|1265.0": {
+      "run_date": "2026-11-26",
+      "ticker": "LLY",
+      "expiration": "2026-12-31",
+      "strike": 1265.0,
+      "premium": 16.9625,
+      "spot": 1392.22,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 1326.73,
+      "min_close": 1314.47,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.013409,
+      "annualized_realized": 0.139838,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-26|CVS|2026-12-31|75.0": {
+      "run_date": "2026-11-26",
+      "ticker": "CVS",
+      "expiration": "2026-12-31",
+      "strike": 75.0,
+      "premium": 1.0375,
+      "spot": 81.06,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 79.63,
+      "min_close": 76.74,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.013833,
+      "annualized_realized": 0.144262,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|PFE|2026-12-31|27.0": {
+      "run_date": "2026-11-27",
+      "ticker": "PFE",
+      "expiration": "2026-12-31",
+      "strike": 27.0,
+      "premium": 0.33999999999999997,
+      "spot": 28.46,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 26.41,
+      "min_close": 25.5,
+      "win": false,
+      "touched": true,
+      "realized_roc": -0.009259,
+      "annualized_realized": -0.099401,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|META|2026-12-31|570.0": {
+      "run_date": "2026-11-27",
+      "ticker": "META",
+      "expiration": "2026-12-31",
+      "strike": 570.0,
+      "premium": 17.5125,
+      "spot": 609.89,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 703.13,
+      "min_close": 625.2221,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.030724,
+      "annualized_realized": 0.329828,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|AAPL|2026-12-31|330.0": {
+      "run_date": "2026-11-27",
+      "ticker": "AAPL",
+      "expiration": "2026-12-31",
+      "strike": 330.0,
+      "premium": 3.425,
+      "spot": 355.58,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 337.33,
+      "min_close": 326.57,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.010379,
+      "annualized_realized": 0.111419,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|AMD|2026-12-31|335.0": {
+      "run_date": "2026-11-27",
+      "ticker": "AMD",
+      "expiration": "2026-12-31",
+      "strike": 335.0,
+      "premium": 16.0,
+      "spot": 406.03,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread"
+      ],
+      "flag_codes": [],
+      "expiry_close": 466.37,
+      "min_close": 407.45,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.047761,
+      "annualized_realized": 0.51273,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|NVDA|2026-12-31|125.0": {
+      "run_date": "2026-11-27",
+      "ticker": "NVDA",
+      "expiration": "2026-12-31",
+      "strike": 125.0,
+      "premium": 4.074999999999999,
+      "spot": 149.3,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 134.85,
+      "min_close": 119.22,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.0326,
+      "annualized_realized": 0.349971,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|AVGO|2026-12-31|255.0": {
+      "run_date": "2026-11-27",
+      "ticker": "AVGO",
+      "expiration": "2026-12-31",
+      "strike": 255.0,
+      "premium": 9.275,
+      "spot": 300.86,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 386.85,
+      "min_close": 309.6488,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.036373,
+      "annualized_realized": 0.39047,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|PLTR|2026-12-31|140.0": {
+      "run_date": "2026-11-27",
+      "ticker": "PLTR",
+      "expiration": "2026-12-31",
+      "strike": 140.0,
+      "premium": 3.6875,
+      "spot": 163.59,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 210.54,
+      "min_close": 168.39,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.026339,
+      "annualized_realized": 0.28276,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|QCOM|2026-12-31|145.0": {
+      "run_date": "2026-11-27",
+      "ticker": "QCOM",
+      "expiration": "2026-12-31",
+      "strike": 145.0,
+      "premium": 3.95,
+      "spot": 168.66,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread"
+      ],
+      "flag_codes": [],
+      "expiry_close": 158.28,
+      "min_close": 145.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.027241,
+      "annualized_realized": 0.292444,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|NOW|2026-12-31|80.0": {
+      "run_date": "2026-11-27",
+      "ticker": "NOW",
+      "expiration": "2026-12-31",
+      "strike": 80.0,
+      "premium": 2.0625,
+      "spot": 92.16,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 81.63,
+      "min_close": 75.55,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.025781,
+      "annualized_realized": 0.276769,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|TXN|2026-12-31|235.0": {
+      "run_date": "2026-11-27",
+      "ticker": "TXN",
+      "expiration": "2026-12-31",
+      "strike": 235.0,
+      "premium": 6.637499999999999,
+      "spot": 270.19,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [],
+      "expiry_close": 283.62,
+      "min_close": 259.04,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.028245,
+      "annualized_realized": 0.303215,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|CRM|2026-12-31|170.0": {
+      "run_date": "2026-11-27",
+      "ticker": "CRM",
+      "expiration": "2026-12-31",
+      "strike": 170.0,
+      "premium": 4.1875,
+      "spot": 197.21,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 152.53,
+      "min_close": 152.53,
+      "win": false,
+      "touched": true,
+      "realized_roc": -0.078132,
+      "annualized_realized": -0.838774,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|TSLA|2026-12-31|335.0": {
+      "run_date": "2026-11-27",
+      "ticker": "TSLA",
+      "expiration": "2026-12-31",
+      "strike": 335.0,
+      "premium": 9.125,
+      "spot": 380.14,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "open_interest"
+      ],
+      "flag_codes": [],
+      "expiry_close": 389.99,
+      "min_close": 347.87,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.027239,
+      "annualized_realized": 0.292417,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|ACN|2026-12-31|215.0": {
+      "run_date": "2026-11-27",
+      "ticker": "ACN",
+      "expiration": "2026-12-31",
+      "strike": 215.0,
+      "premium": 5.574999999999999,
+      "spot": 240.49,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 234.04,
+      "min_close": 213.98,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.02593,
+      "annualized_realized": 0.278369,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|ADBE|2026-12-31|205.0": {
+      "run_date": "2026-11-27",
+      "ticker": "ADBE",
+      "expiration": "2026-12-31",
+      "strike": 205.0,
+      "premium": 4.6125,
+      "spot": 232.83,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 202.2,
+      "min_close": 198.12,
+      "win": false,
+      "touched": true,
+      "realized_roc": 0.008841,
+      "annualized_realized": 0.094916,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|CAT|2026-12-31|480.0": {
+      "run_date": "2026-11-27",
+      "ticker": "CAT",
+      "expiration": "2026-12-31",
+      "strike": 480.0,
+      "premium": 10.6875,
+      "spot": 543.69,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 567.74,
+      "min_close": 528.5,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.022266,
+      "annualized_realized": 0.239028,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|NKE|2026-12-31|33.0": {
+      "run_date": "2026-11-27",
+      "ticker": "NKE",
+      "expiration": "2026-12-31",
+      "strike": 33.0,
+      "premium": 0.7925,
+      "spot": 36.66,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 32.44,
+      "min_close": 31.75,
+      "win": false,
+      "touched": true,
+      "realized_roc": 0.007045,
+      "annualized_realized": 0.075635,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|CHTR|2026-12-31|130.0": {
+      "run_date": "2026-11-27",
+      "ticker": "CHTR",
+      "expiration": "2026-12-31",
+      "strike": 130.0,
+      "premium": 3.0125,
+      "spot": 147.27,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 177.66,
+      "min_close": 146.86,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.023173,
+      "annualized_realized": 0.24877,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|CSCO|2026-12-31|85.0": {
+      "run_date": "2026-11-27",
+      "ticker": "CSCO",
+      "expiration": "2026-12-31",
+      "strike": 85.0,
+      "premium": 1.4024999999999999,
+      "spot": 94.2,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 134.31,
+      "min_close": 98.13,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.0165,
+      "annualized_realized": 0.177132,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|MSFT|2026-12-31|445.0": {
+      "run_date": "2026-11-27",
+      "ticker": "MSFT",
+      "expiration": "2026-12-31",
+      "strike": 445.0,
+      "premium": 6.9,
+      "spot": 489.93,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread"
+      ],
+      "flag_codes": [],
+      "expiry_close": 457.31,
+      "min_close": 422.28,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.015506,
+      "annualized_realized": 0.166457,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|UNH|2026-12-31|315.0": {
+      "run_date": "2026-11-27",
+      "ticker": "UNH",
+      "expiration": "2026-12-31",
+      "strike": 315.0,
+      "premium": 5.0,
+      "spot": 346.19,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 350.1,
+      "min_close": 337.76,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.015873,
+      "annualized_realized": 0.170401,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|BKNG|2026-12-31|135.0": {
+      "run_date": "2026-11-27",
+      "ticker": "BKNG",
+      "expiration": "2026-12-31",
+      "strike": 135.0,
+      "premium": 2.1,
+      "spot": 149.5,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 145.33,
+      "min_close": 145.33,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.015556,
+      "annualized_realized": 0.166993,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|NFLX|2026-12-31|54.0": {
+      "run_date": "2026-11-27",
+      "ticker": "NFLX",
+      "expiration": "2026-12-31",
+      "strike": 54.0,
+      "premium": 0.8200000000000001,
+      "spot": 59.41,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread"
+      ],
+      "flag_codes": [],
+      "expiry_close": 62.34,
+      "min_close": 57.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.015185,
+      "annualized_realized": 0.163017,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|GE|2026-12-31|290.0": {
+      "run_date": "2026-11-27",
+      "ticker": "GE",
+      "expiration": "2026-12-31",
+      "strike": 290.0,
+      "premium": 4.6,
+      "spot": 316.98,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 340.96,
+      "min_close": 319.7821,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.015862,
+      "annualized_realized": 0.170284,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|BA|2026-12-31|150.0": {
+      "run_date": "2026-11-27",
+      "ticker": "BA",
+      "expiration": "2026-12-31",
+      "strike": 150.0,
+      "premium": 2.1525,
+      "spot": 164.53,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread"
+      ],
+      "flag_codes": [],
+      "expiry_close": 158.98,
+      "min_close": 150.17,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.01435,
+      "annualized_realized": 0.154051,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|INTU|2026-12-31|240.0": {
+      "run_date": "2026-11-27",
+      "ticker": "INTU",
+      "expiration": "2026-12-31",
+      "strike": 240.0,
+      "premium": 3.575,
+      "spot": 271.72,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 274.99,
+      "min_close": 269.89,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.014896,
+      "annualized_realized": 0.159911,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|IBM|2026-12-31|220.0": {
+      "run_date": "2026-11-27",
+      "ticker": "IBM",
+      "expiration": "2026-12-31",
+      "strike": 220.0,
+      "premium": 2.75,
+      "spot": 243.47,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 279.22,
+      "min_close": 245.24,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.0125,
+      "annualized_realized": 0.134191,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|LLY|2026-12-31|1265.0": {
+      "run_date": "2026-11-27",
+      "ticker": "LLY",
+      "expiration": "2026-12-31",
+      "strike": 1265.0,
+      "premium": 16.9625,
+      "spot": 1392.22,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 1326.73,
+      "min_close": 1314.47,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.013409,
+      "annualized_realized": 0.143951,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-27|TGT|2026-12-31|160.0": {
+      "run_date": "2026-11-27",
+      "ticker": "TGT",
+      "expiration": "2026-12-31",
+      "strike": 160.0,
+      "premium": 2.3100000000000005,
+      "spot": 172.22,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [],
+      "expiry_close": 156.95,
+      "min_close": 156.95,
+      "win": false,
+      "touched": true,
+      "realized_roc": -0.004625,
+      "annualized_realized": -0.049651,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|NFLX|2026-12-31|56.0": {
+      "run_date": "2026-11-28",
+      "ticker": "NFLX",
+      "expiration": "2026-12-31",
+      "strike": 56.0,
+      "premium": 0.9075,
+      "spot": 60.93,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 62.34,
+      "min_close": 57.98,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.016205,
+      "annualized_realized": 0.179241,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|PFE|2026-12-31|27.0": {
+      "run_date": "2026-11-28",
+      "ticker": "PFE",
+      "expiration": "2026-12-31",
+      "strike": 27.0,
+      "premium": 0.2925,
+      "spot": 28.52,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 26.41,
+      "min_close": 25.5,
+      "win": false,
+      "touched": true,
+      "realized_roc": -0.011019,
+      "annualized_realized": -0.121872,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|VZ|2026-12-31|45.0": {
+      "run_date": "2026-11-28",
+      "ticker": "VZ",
+      "expiration": "2026-12-31",
+      "strike": 45.0,
+      "premium": 0.3325,
+      "spot": 47.54,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 51.16,
+      "min_close": 46.8,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.007389,
+      "annualized_realized": 0.081726,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|META|2026-12-31|560.0": {
+      "run_date": "2026-11-28",
+      "ticker": "META",
+      "expiration": "2026-12-31",
+      "strike": 560.0,
+      "premium": 9.5375,
+      "spot": 628.96,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 703.13,
+      "min_close": 625.2221,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.017031,
+      "annualized_realized": 0.188376,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|AAPL|2026-12-31|335.0": {
+      "run_date": "2026-11-28",
+      "ticker": "AAPL",
+      "expiration": "2026-12-31",
+      "strike": 335.0,
+      "premium": 2.88,
+      "spot": 358.54,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [],
+      "expiry_close": 337.33,
+      "min_close": 326.57,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.008597,
+      "annualized_realized": 0.095088,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|MSFT|2026-12-31|445.0": {
+      "run_date": "2026-11-28",
+      "ticker": "MSFT",
+      "expiration": "2026-12-31",
+      "strike": 445.0,
+      "premium": 5.425,
+      "spot": 492.85,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 457.31,
+      "min_close": 422.28,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.012191,
+      "annualized_realized": 0.13484,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|XOM|2026-12-31|150.0": {
+      "run_date": "2026-11-28",
+      "ticker": "XOM",
+      "expiration": "2026-12-31",
+      "strike": 150.0,
+      "premium": 1.705,
+      "spot": 160.18,
+      "group": "candidate",
+      "rejection_codes": [],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 163.73,
+      "min_close": 146.63,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.011367,
+      "annualized_realized": 0.125722,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|AMD|2026-12-31|355.0": {
+      "run_date": "2026-11-28",
+      "ticker": "AMD",
+      "expiration": "2026-12-31",
+      "strike": 355.0,
+      "premium": 14.5625,
+      "spot": 424.54,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 466.37,
+      "min_close": 407.45,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.041021,
+      "annualized_realized": 0.453719,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|AVGO|2026-12-31|270.0": {
+      "run_date": "2026-11-28",
+      "ticker": "AVGO",
+      "expiration": "2026-12-31",
+      "strike": 270.0,
+      "premium": 9.0625,
+      "spot": 312.34,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [],
+      "expiry_close": 386.85,
+      "min_close": 309.6488,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.033565,
+      "annualized_realized": 0.371247,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|NVDA|2026-12-31|130.0": {
+      "run_date": "2026-11-28",
+      "ticker": "NVDA",
+      "expiration": "2026-12-31",
+      "strike": 130.0,
+      "premium": 4.0375,
+      "spot": 150.49,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 134.85,
+      "min_close": 119.22,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.031058,
+      "annualized_realized": 0.343517,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|PLTR|2026-12-31|150.0": {
+      "run_date": "2026-11-28",
+      "ticker": "PLTR",
+      "expiration": "2026-12-31",
+      "strike": 150.0,
+      "premium": 3.7125,
+      "spot": 172.17,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 210.54,
+      "min_close": 168.39,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.02475,
+      "annualized_realized": 0.27375,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|QCOM|2026-12-31|155.0": {
+      "run_date": "2026-11-28",
+      "ticker": "QCOM",
+      "expiration": "2026-12-31",
+      "strike": 155.0,
+      "premium": 3.75,
+      "spot": 179.27,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 158.28,
+      "min_close": 145.98,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.024194,
+      "annualized_realized": 0.267595,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|CRM|2026-12-31|175.0": {
+      "run_date": "2026-11-28",
+      "ticker": "CRM",
+      "expiration": "2026-12-31",
+      "strike": 175.0,
+      "premium": 4.7125,
+      "spot": 198.21,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "earnings"
+      ],
+      "flag_codes": [],
+      "expiry_close": 152.53,
+      "min_close": 152.53,
+      "win": false,
+      "touched": true,
+      "realized_roc": -0.101471,
+      "annualized_realized": -1.122336,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|NOW|2026-12-31|80.0": {
+      "run_date": "2026-11-28",
+      "ticker": "NOW",
+      "expiration": "2026-12-31",
+      "strike": 80.0,
+      "premium": 1.6475,
+      "spot": 92.8,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 81.63,
+      "min_close": 75.55,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.020594,
+      "annualized_realized": 0.227779,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|TSLA|2026-12-31|355.0": {
+      "run_date": "2026-11-28",
+      "ticker": "TSLA",
+      "expiration": "2026-12-31",
+      "strike": 355.0,
+      "premium": 8.6375,
+      "spot": 400.0,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move"
+      ],
+      "flag_codes": [],
+      "expiry_close": 389.99,
+      "min_close": 347.87,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.024331,
+      "annualized_realized": 0.269115,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|TXN|2026-12-31|250.0": {
+      "run_date": "2026-11-28",
+      "ticker": "TXN",
+      "expiration": "2026-12-31",
+      "strike": 250.0,
+      "premium": 6.2125,
+      "spot": 281.85,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 283.62,
+      "min_close": 259.04,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.02485,
+      "annualized_realized": 0.274856,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|ADBE|2026-12-31|205.0": {
+      "run_date": "2026-11-28",
+      "ticker": "ADBE",
+      "expiration": "2026-12-31",
+      "strike": 205.0,
+      "premium": 4.2125,
+      "spot": 234.79,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 202.2,
+      "min_close": 198.12,
+      "win": false,
+      "touched": true,
+      "realized_roc": 0.00689,
+      "annualized_realized": 0.07621,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|ACN|2026-12-31|215.0": {
+      "run_date": "2026-11-28",
+      "ticker": "ACN",
+      "expiration": "2026-12-31",
+      "strike": 215.0,
+      "premium": 4.95,
+      "spot": 241.84,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 234.04,
+      "min_close": 213.98,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.023023,
+      "annualized_realized": 0.254651,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|NKE|2026-12-31|33.0": {
+      "run_date": "2026-11-28",
+      "ticker": "NKE",
+      "expiration": "2026-12-31",
+      "strike": 33.0,
+      "premium": 0.6174999999999999,
+      "spot": 37.32,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "earnings"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 32.44,
+      "min_close": 31.75,
+      "win": false,
+      "touched": true,
+      "realized_roc": 0.001742,
+      "annualized_realized": 0.019272,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|CAT|2026-12-31|500.0": {
+      "run_date": "2026-11-28",
+      "ticker": "CAT",
+      "expiration": "2026-12-31",
+      "strike": 500.0,
+      "premium": 9.0625,
+      "spot": 561.74,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 567.74,
+      "min_close": 528.5,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.018125,
+      "annualized_realized": 0.200473,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|CHTR|2026-12-31|134.0": {
+      "run_date": "2026-11-28",
+      "ticker": "CHTR",
+      "expiration": "2026-12-31",
+      "strike": 134.0,
+      "premium": 2.4,
+      "spot": 153.87,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 177.66,
+      "min_close": 146.86,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.01791,
+      "annualized_realized": 0.1981,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|BKNG|2026-12-31|130.0": {
+      "run_date": "2026-11-28",
+      "ticker": "BKNG",
+      "expiration": "2026-12-31",
+      "strike": 130.0,
+      "premium": 1.9,
+      "spot": 150.39,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "quote_indicative",
+        "thin_call_side"
+      ],
+      "expiry_close": 145.33,
+      "min_close": 145.33,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.014615,
+      "annualized_realized": 0.161655,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|UNH|2026-12-31|320.0": {
+      "run_date": "2026-11-28",
+      "ticker": "UNH",
+      "expiration": "2026-12-31",
+      "strike": 320.0,
+      "premium": 4.7125,
+      "spot": 351.41,
+      "group": "near_miss",
+      "rejection_codes": [
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 350.1,
+      "min_close": 337.76,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.014727,
+      "annualized_realized": 0.162885,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|INTU|2026-12-31|240.0": {
+      "run_date": "2026-11-28",
+      "ticker": "INTU",
+      "expiration": "2026-12-31",
+      "strike": 240.0,
+      "premium": 3.1,
+      "spot": 271.94,
+      "group": "near_miss",
+      "rejection_codes": [
+        "implied_move",
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 274.99,
+      "min_close": 269.89,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.012917,
+      "annualized_realized": 0.142866,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|UNP|2026-12-31|275.0": {
+      "run_date": "2026-11-28",
+      "ticker": "UNP",
+      "expiration": "2026-12-31",
+      "strike": 275.0,
+      "premium": 3.8,
+      "spot": 297.89,
+      "group": "near_miss",
+      "rejection_codes": [
+        "open_interest"
+      ],
+      "flag_codes": [
+        "quote_indicative",
+        "thin_call_side"
+      ],
+      "expiry_close": 288.77,
+      "min_close": 275.75,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.013818,
+      "annualized_realized": 0.152837,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|IBM|2026-12-31|230.0": {
+      "run_date": "2026-11-28",
+      "ticker": "IBM",
+      "expiration": "2026-12-31",
+      "strike": 230.0,
+      "premium": 3.425,
+      "spot": 248.08,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 279.22,
+      "min_close": 245.24,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.014891,
+      "annualized_realized": 0.164707,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|BA|2026-12-31|155.0": {
+      "run_date": "2026-11-28",
+      "ticker": "BA",
+      "expiration": "2026-12-31",
+      "strike": 155.0,
+      "premium": 2.2475,
+      "spot": 167.24,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [],
+      "expiry_close": 158.98,
+      "min_close": 150.17,
+      "win": true,
+      "touched": true,
+      "realized_roc": 0.0145,
+      "annualized_realized": 0.160379,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|LLY|2026-12-31|1275.0": {
+      "run_date": "2026-11-28",
+      "ticker": "LLY",
+      "expiration": "2026-12-31",
+      "strike": 1275.0,
+      "premium": 17.2125,
+      "spot": 1392.38,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [],
+      "expiry_close": 1326.73,
+      "min_close": 1314.47,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.0135,
+      "annualized_realized": 0.149318,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|CSCO|2026-12-31|87.0": {
+      "run_date": "2026-11-28",
+      "ticker": "CSCO",
+      "expiration": "2026-12-31",
+      "strike": 87.0,
+      "premium": 1.095,
+      "spot": 97.04,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 134.31,
+      "min_close": 98.13,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.012586,
+      "annualized_realized": 0.139211,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|GE|2026-12-31|295.0": {
+      "run_date": "2026-11-28",
+      "ticker": "GE",
+      "expiration": "2026-12-31",
+      "strike": 295.0,
+      "premium": 4.0375,
+      "spot": 323.94,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 340.96,
+      "min_close": 319.7821,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.013686,
+      "annualized_realized": 0.15138,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|GM|2026-12-31|78.0": {
+      "run_date": "2026-11-28",
+      "ticker": "GM",
+      "expiration": "2026-12-31",
+      "strike": 78.0,
+      "premium": 1.0,
+      "spot": 85.2,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 90.31,
+      "min_close": 80.89,
+      "win": true,
+      "touched": false,
+      "realized_roc": 0.012821,
+      "annualized_realized": 0.141803,
+      "evaluated_at": "2027-01-01"
+    },
+    "2026-11-28|TGT|2026-12-31|160.0": {
+      "run_date": "2026-11-28",
+      "ticker": "TGT",
+      "expiration": "2026-12-31",
+      "strike": 160.0,
+      "premium": 1.9224999999999999,
+      "spot": 171.97,
+      "group": "near_miss",
+      "rejection_codes": [
+        "spread",
+        "open_interest"
+      ],
+      "flag_codes": [
+        "thin_call_side"
+      ],
+      "expiry_close": 156.95,
+      "min_close": 156.95,
+      "win": false,
+      "touched": true,
+      "realized_roc": -0.007047,
+      "annualized_realized": -0.077943,
+      "evaluated_at": "2027-01-01"
     }
   },
   "summary": {
     "candidates": {
-      "n": 948,
-      "wins": 735,
-      "win_rate": 0.7753,
-      "avg_realized_roc": 0.001162
+      "n": 967,
+      "wins": 750,
+      "win_rate": 0.7756,
+      "avg_realized_roc": 0.001327
     },
     "near_misses": {
-      "n": 1885,
-      "wins": 1489,
-      "win_rate": 0.7899,
-      "avg_realized_roc": -0.000399
+      "n": 1999,
+      "wins": 1588,
+      "win_rate": 0.7944,
+      "avg_realized_roc": 0.000572
     },
     "by_rejection_code": {
       "distance": {
@@ -59095,28 +62008,28 @@
         "avg_realized_roc": 0.006061
       },
       "earnings": {
-        "n": 1376,
-        "wins": 1046,
-        "win_rate": 0.7602,
-        "avg_realized_roc": -0.004099
+        "n": 1401,
+        "wins": 1059,
+        "win_rate": 0.7559,
+        "avg_realized_roc": -0.004005
       },
       "implied_move": {
-        "n": 720,
-        "wins": 537,
-        "win_rate": 0.7458,
-        "avg_realized_roc": -0.001926
+        "n": 796,
+        "wins": 600,
+        "win_rate": 0.7538,
+        "avg_realized_roc": -0.0
       },
       "open_interest": {
-        "n": 831,
-        "wins": 695,
-        "win_rate": 0.8363,
-        "avg_realized_roc": 0.001249
+        "n": 901,
+        "wins": 758,
+        "win_rate": 0.8413,
+        "avg_realized_roc": 0.002281
       },
       "spread": {
-        "n": 1155,
-        "wins": 980,
-        "win_rate": 0.8485,
-        "avg_realized_roc": 0.005894
+        "n": 1241,
+        "wins": 1057,
+        "win_rate": 0.8517,
+        "avg_realized_roc": 0.006645
       },
       "yield_30dte": {
         "n": 3,
@@ -59139,16 +62052,16 @@
         "avg_realized_roc": 0.018289
       },
       "quote_indicative": {
-        "n": 54,
-        "wins": 50,
-        "win_rate": 0.9259,
-        "avg_realized_roc": 0.014377
+        "n": 56,
+        "wins": 52,
+        "win_rate": 0.9286,
+        "avg_realized_roc": 0.014371
       },
       "thin_call_side": {
-        "n": 955,
-        "wins": 790,
-        "win_rate": 0.8272,
-        "avg_realized_roc": 0.003385
+        "n": 1028,
+        "wins": 853,
+        "win_rate": 0.8298,
+        "avg_realized_roc": 0.004221
       }
     }
   }
